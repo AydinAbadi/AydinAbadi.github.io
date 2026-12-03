@@ -15,6 +15,38 @@
   <link rel="manifest" href="/site.webmanifest">
 
   <link rel="stylesheet" href="/assets/site.css?v=20260903-1">
+  <style>
+    #financial-cryptography .research-theme-layout {
+      grid-template-columns: 80px minmax(0, 1fr);
+      row-gap: 1.5rem;
+    }
+
+    #financial-cryptography .research-theme-copy {
+      max-width: 76ch;
+    }
+
+    #financial-cryptography .research-evidence {
+      grid-column: 2;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    @media (max-width: 1080px) {
+      #financial-cryptography .research-theme-layout {
+        grid-template-columns: 60px minmax(0, 1fr);
+      }
+    }
+
+    @media (max-width: 720px) {
+      #financial-cryptography .research-theme-layout,
+      #financial-cryptography .research-evidence {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      #financial-cryptography .research-evidence {
+        grid-column: 1;
+      }
+    }
+  </style>
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Aydin Abadi">
   <meta property="og:title" content="Research | Aydin Abadi">
