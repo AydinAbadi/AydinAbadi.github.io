@@ -650,7 +650,7 @@ p:last-child {
 .project-grid {
   display: grid;
   gap: 1rem;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
 .theme-grid-home {
@@ -658,15 +658,17 @@ p:last-child {
 }
 
 .project-grid-featured {
-  grid-template-columns: repeat(6, 1fr);
+  grid-template-columns: repeat(6, minmax(0, 1fr));
 }
 
-.project-grid-featured > .project-card:nth-child(-n + 2) {
-  grid-column: span 3;
-}
-
-.project-grid-featured > .project-card:nth-child(n + 3) {
+.project-grid-featured > .project-card {
   grid-column: span 2;
+}
+
+.project-grid-featured > .project-card:where(:nth-child(-n + 2)),
+.project-grid-featured > .project-card:where(:nth-child(6):nth-last-child(2)),
+.project-grid-featured > .project-card:where(:nth-child(7):last-child) {
+  grid-column: span 3;
 }
 
 .theme-card {
@@ -921,9 +923,11 @@ p:last-child {
   border: 1px solid #ddc692;
   display: grid;
   gap: 1.5rem;
-  grid-template-columns: auto 1fr auto;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  max-width: 1152px;
   padding-bottom: 2rem;
   padding-top: 2rem;
+  width: calc(100% - 4rem);
 }
 
 .opportunity-icon {
@@ -1034,7 +1038,7 @@ p:last-child {
   align-items: start;
   display: grid;
   gap: 3rem;
-  grid-template-columns: 80px 1fr 0.9fr;
+  grid-template-columns: 80px minmax(0, 1fr) minmax(0, 0.9fr);
 }
 
 .research-theme-number {
@@ -2248,12 +2252,12 @@ p:last-child {
   }
 
   .research-theme-layout {
-    grid-template-columns: 60px 1fr;
+    grid-template-columns: 60px minmax(0, 1fr);
   }
 
   .research-evidence {
     grid-column: 2;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .affiliate-grid {
@@ -2319,9 +2323,21 @@ p:last-child {
 
   .proof-grid,
   .theme-grid,
-  .project-grid,
-  .people-preview-grid {
+  .project-grid {
     grid-template-columns: 1fr;
+  }
+
+  .theme-grid-home,
+  .project-grid-featured {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .opportunity-card {
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+
+  .opportunity-actions {
+    grid-column: 2;
   }
 
   .proof-grid > div {
@@ -2337,6 +2353,10 @@ p:last-child {
 
   .project-grid-featured > .project-card {
     grid-column: auto;
+  }
+
+  .project-grid-featured > .project-card:where(:last-child:nth-child(odd)) {
+    grid-column: 1 / -1;
   }
 
   .lab-feature-grid,
@@ -2499,6 +2519,9 @@ p:last-child {
   }
 
   .engagement-grid,
+  .theme-grid-home,
+  .project-grid-featured,
+  .people-preview-grid,
   .route-card-grid,
   .engagement-detail-grid,
   .institution-routes,
@@ -2531,7 +2554,12 @@ p:last-child {
   }
 
   .opportunity-actions {
+    grid-column: auto;
     width: 100%;
+  }
+
+  .opportunity-card {
+    width: calc(100% - 2.4rem);
   }
 
   .contact-band-inner {
