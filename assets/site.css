@@ -450,14 +450,14 @@ p:last-child {
   display: grid;
   gap: 6.5rem;
   grid-template-columns: minmax(0, 1.16fr) minmax(350px, 0.84fr);
-  min-height: 730px;
-  padding-bottom: 5.5rem;
-  padding-top: 5.5rem;
+  min-height: 620px;
+  padding-bottom: 4.75rem;
+  padding-top: 4.75rem;
   position: relative;
 }
 
 .hero-copy h1 {
-  font-size: clamp(2.65rem, 4.1vw, 3.8rem);
+  font-size: clamp(2.4rem, 3.8vw, 3.35rem);
   margin-bottom: 1.6rem;
   max-width: 780px;
 }
@@ -477,7 +477,7 @@ p:last-child {
 }
 
 .hero-portrait-wrap {
-  min-height: 455px;
+  min-height: 380px;
   position: relative;
 }
 
@@ -489,7 +489,7 @@ p:last-child {
   position: absolute;
   right: 0;
   top: 0;
-  width: min(100%, 300px);
+  width: min(100%, 250px);
 }
 
 .portrait-frame::before {
@@ -631,7 +631,7 @@ p:last-child {
 }
 
 .section-heading h2 {
-  font-size: clamp(2.25rem, 4vw, 3.65rem);
+  font-size: clamp(2.15rem, 3.6vw, 3.25rem);
   margin-bottom: 1rem;
 }
 
@@ -999,7 +999,7 @@ p:last-child {
 }
 
 .page-intro h1 {
-  font-size: clamp(3.35rem, 6vw, 5.8rem);
+  font-size: clamp(2.9rem, 5vw, 4.55rem);
   margin-bottom: 0;
 }
 
@@ -1266,7 +1266,7 @@ p:last-child {
 
 .lab-hero h1 {
   color: var(--ink);
-  font-size: clamp(3.35rem, 5.7vw, 5.3rem);
+  font-size: clamp(2.9rem, 4.8vw, 4.35rem);
   margin-bottom: 1.5rem;
 }
 
@@ -2244,7 +2244,7 @@ p:last-child {
   }
 
   .hero-copy h1 {
-    font-size: clamp(2.45rem, 4.2vw, 3.45rem);
+    font-size: clamp(2.3rem, 3.8vw, 3.1rem);
   }
 
   .engagement-grid {
@@ -2307,14 +2307,14 @@ p:last-child {
   .hero-portrait-wrap {
     margin: 0 auto;
     max-width: 360px;
-    min-height: 410px;
+    min-height: 345px;
     width: 100%;
   }
 
   .portrait-frame {
     right: 50%;
     transform: translateX(50%);
-    width: min(78%, 280px);
+    width: min(78%, 230px);
   }
 
   .protocol-dots {
@@ -2458,12 +2458,12 @@ p:last-child {
   }
 
   .hero-copy h1 {
-    font-size: clamp(2.1rem, 8.4vw, 2.8rem);
+    font-size: clamp(1.95rem, 7.8vw, 2.55rem);
   }
 
   .lab-hero h1,
   .page-intro h1 {
-    font-size: clamp(2.85rem, 12vw, 4rem);
+    font-size: clamp(2.3rem, 10vw, 3.3rem);
   }
 
   .hero-lede {
@@ -2480,7 +2480,7 @@ p:last-child {
     position: relative;
     right: auto;
     transform: none;
-    width: min(60vw, 240px);
+    width: min(60vw, 200px);
   }
 
   .protocol-dots {
@@ -2511,7 +2511,7 @@ p:last-child {
   .lab-feature h2,
   .contact-band h2,
   .lab-engage h2 {
-    font-size: clamp(2.1rem, 9vw, 3rem);
+    font-size: clamp(1.95rem, 8vw, 2.7rem);
   }
 
   .section-action {
