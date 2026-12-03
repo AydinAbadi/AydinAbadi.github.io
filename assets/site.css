@@ -991,11 +991,11 @@ p:last-child {
 .page-intro {
   background: var(--paper);
   border-bottom: 1px solid var(--line);
-  padding: 7rem 0 6rem;
+  padding: clamp(2.75rem, 5vw, 4.25rem) 0;
 }
 
 .page-intro-grid {
-  align-items: end;
+  align-items: start;
   display: grid;
   gap: 5rem;
   grid-template-columns: 1.05fr 0.95fr;
@@ -2381,10 +2381,6 @@ p:last-child {
     border-right: 0;
     min-height: 0;
     padding: 0 0 2.5rem;
-  }
-
-  .page-intro {
-    padding: 5rem 0 4.5rem;
   }
 
   .lab-hero-grid {
