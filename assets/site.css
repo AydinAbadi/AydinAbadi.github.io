@@ -775,7 +775,7 @@ p:last-child {
 .project-animation {
   height: auto;
   margin-top: auto;
-  max-width: 100%;
+  width: 100%;
 }
 
 .project-animation + .card-links {
