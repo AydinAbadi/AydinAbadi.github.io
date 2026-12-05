@@ -772,6 +772,16 @@ p:last-child {
   padding-top: 1.2rem;
 }
 
+.project-animation {
+  height: auto;
+  margin-top: auto;
+  max-width: 100%;
+}
+
+.project-animation + .card-links {
+  margin-top: 0;
+}
+
 .lab-feature {
   background: var(--white);
   color: var(--text);
