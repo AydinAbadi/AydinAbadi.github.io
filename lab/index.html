@@ -72,24 +72,29 @@
       <div>
         <p class="eyebrow">Research programme</p>
         <h2 style="font-size: clamp(1.65rem, 3vw, 2.5rem); overflow-wrap: anywhere">Cryptographically Accountable Delegation</h2>
-        <p class="large-copy">How can people delegate a task while retaining control over their data and the means to challenge the outcome?</p>
+        <p class="large-copy">How can cryptography let people delegate work, from private database queries to AI training, while retaining the power to check and challenge the outcome?</p>
       </div>
       <div>
-        <p>CASL’s wider research covers privacy-preserving computation and learning, private access, verifiable computation, financial cryptography and cryptanalysis. In <a href="/research/#private-access-verifiable-computation">post-quantum cryptography</a>, the lab designs protocols with information-theoretic security that can run on devices with limited memory, bandwidth or processing power. The lab specifies each protocol’s assumptions and what it reveals, and evaluates implementation costs where appropriate.</p>
+        <p>CASL designs cryptographic protocols, proves their security under explicit assumptions and uses cryptanalysis to examine where security proofs fall short. Its research spans private computation, verifiable outsourcing and financial cryptography. In <a href="/research/#private-access-verifiable-computation">post-quantum cryptography</a>, the lab develops protocols with information-theoretic security for devices with limited memory, bandwidth or processing power.</p>
+        <p>In privacy-preserving machine learning, the lab studies how to train models and obtain predictions without disclosing sensitive records, and how to check the work of the server running the computation.</p>
       </div>
     </div>
     <div class="programme-questions">
       <article>
         <h3>What stays private?</h3>
         <div>
+          <p>When a connected device delegates model training, even intermediate results can reveal information about its data. A study of 29 systems examines what the machine doing the training can infer.</p>
+          <p><a class="text-link" href="https://arxiv.org/abs/2611.34876">When FL Clients Cannot Train – Delegated Federated Learning for IoT</a></p>
+          <p>Financial institutions can train a shared fraud detection model without pooling their raw transaction records.</p>
+          <p><a class="text-link" href="https://arxiv.org/abs/2401.10765">STARLIT</a></p>
+          <p>For private inference, a client can learn a statistic about selected records without learning anything else about them. One application is nearest-neighbour classification.</p>
+          <p><a class="text-link" href="https://eprint.iacr.org/2025/371">Functional Oblivious Transfer with Applications in Privacy-Preserving Machine Learning</a></p>
           <p>Organisations can ask a cloud provider to find records they have in common without exchanging their full lists. This is known as delegated private set intersection (PSI).</p>
           <p><a class="text-link" href="https://doi.org/10.1007/978-3-319-18467-8_1">O-PSI</a> and <a class="text-link" href="https://doi.org/10.1109/TDSC.2017.2708710" title="Efficient Delegated Private Set Intersection on Outsourced Private Datasets">Efficient Delegated PSI</a></p>
           <p>Several organisations can update their records and repeat the comparison without uploading their full datasets again.</p>
           <p><a class="text-link" href="https://doi.org/10.1007/978-3-031-18283-9_6">Feather</a></p>
           <p>A device can also retrieve a record through a proxy while keeping its choice private, provided the proxy and database do not collude.</p>
           <p><a class="text-link" href="https://arxiv.org/abs/2603.14492">Oblivis</a></p>
-          <p>When an IoT device lacks the computing power to train a model, it can delegate training to another machine. This survey examines what that machine can learn about the device’s data.</p>
-          <p><a class="text-link" href="https://arxiv.org/abs/2611.34876">When FL Clients Cannot Train – Delegated Federated Learning for IoT</a></p>
         </div>
       </article>
       <article>
@@ -97,6 +102,7 @@
         <div>
           <p>With Tempora-Fusion, participants can authorise a particular calculation, such as a weighted sum, after locking their individual inputs.</p>
           <p><a class="text-link" href="https://arxiv.org/abs/2406.15070">Tempora-Fusion</a></p>
+          <p>In machine learning, permission to make a prediction using a record need not include permission to train a model on it. How can a data owner enforce that distinction when a server performs the computation?</p>
         </div>
       </article>
       <article>
@@ -115,6 +121,7 @@
           <p><a class="text-link" href="https://doi.org/10.1007/978-3-662-54970-4_9">VD-PSI</a></p>
           <p>Once the verification key becomes public, anyone with a classical computer can check the proof of a delegated quantum computation.</p>
           <p><a class="text-link" href="https://arxiv.org/abs/2604.23516">Time-Delayed Publicly Verifiable Quantum Computation for Classical Verifiers</a></p>
+          <p>In delegated federated learning, a signature can identify who sent a model update. How can the data owner also verify that the authorised party used the agreed data and training procedure?</p>
         </div>
       </article>
       <article>
@@ -124,6 +131,7 @@
           <p><a class="text-link" href="https://arxiv.org/abs/2208.00283">Recurring Contingent Service Payment</a></p>
           <p>When a customer is tricked into authorising a payment, the protocol lets them present evidence for reimbursement while protecting the privacy of those involved.</p>
           <p><a class="text-link" href="https://eprint.iacr.org/2022/107">Payment with Dispute Resolution: A Protocol for Reimbursing Fraud Victims</a></p>
+          <p>An emerging question in financial cryptography is how to verify the refund due when an AI agent makes a purchase on someone’s behalf, while keeping unrelated transaction details private.</p>
         </div>
       </article>
     </div>
